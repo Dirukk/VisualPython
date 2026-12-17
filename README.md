@@ -1,2 +1,2 @@
-# VirtualPython
-VPy 1.0.0
+# VisualPython
+VPy 1.0.1
